@@ -1,0 +1,2 @@
+# Unity AnimatorのAnimationEvent確認を高速化するEditor拡張
+
