@@ -1,2 +1,1 @@
-# Unity AnimatorのAnimationEvent確認を高速化するEditor拡張
-
+# Unity AnimatorのAnimationEventを一覧で確認できるウインドウ
